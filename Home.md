@@ -1,4 +1,4 @@
-Tutorial 00 : Hello OpenGL with QML
+Tutorial 00 : Basic QML
 
 Tutorial 01 : QQuickFramebufferObject
 
